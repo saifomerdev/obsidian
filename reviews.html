@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Guest Reviews — OBSIDIAN Fine Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">OBSIDIAN</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <nav id="navbar">
+    <div class="nav-brand">
+      <a href="index.html"><span class="brand-diamond">◆</span> <span class="brand-name">OBSIDIAN</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="about.html"    class="nav-link">About</a></li>
+      <li><a href="menu.html"     class="nav-link">Menu</a></li>
+      <li><a href="gallery.html"  class="nav-link">Gallery</a></li>
+      <li><a href="reviews.html"  class="nav-link active">Reviews</a></li>
+      <li><a href="contact.html"  class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme"><i class="ri-sun-line"></i></button>
+      <a href="reservation.html" class="btn-reserve">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE BANNER -->
+  <div class="page-banner">
+    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1800&q=70" alt="Reviews" />
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-content">
+      <span class="section-eyebrow">Guest Stories</span>
+      <h1 class="page-banner-title">What Guests <em>Say</em></h1>
+    </div>
+  </div>
+
+  <!-- ═══════════ REVIEWS SECTION ═══════════ -->
+  <section class="testimonials section" style="background:var(--dark);">
+    <div class="container">
+
+      <!-- Rating Summary -->
+      <div class="rating-summary glass-card reveal-up">
+        <div class="rs-score">
+          <span class="rs-num">4.9</span>
+          <div class="rs-stars">★★★★★</div>
+          <span class="rs-count">Based on 340+ reviews</span>
+        </div>
+        <div class="rs-bars">
+          <div class="rs-bar-row"><span>5 ★</span><div class="rs-bar"><div class="rs-fill" style="width:92%"></div></div><span>92%</span></div>
+          <div class="rs-bar-row"><span>4 ★</span><div class="rs-bar"><div class="rs-fill" style="width:6%"></div></div><span>6%</span></div>
+          <div class="rs-bar-row"><span>3 ★</span><div class="rs-bar"><div class="rs-fill" style="width:1.5%"></div></div><span>1.5%</span></div>
+          <div class="rs-bar-row"><span>2 ★</span><div class="rs-bar"><div class="rs-fill" style="width:0.5%"></div></div><span>0.5%</span></div>
+          <div class="rs-bar-row"><span>1 ★</span><div class="rs-bar"><div class="rs-fill" style="width:0%"></div></div><span>0%</span></div>
+        </div>
+      </div>
+
+      <!-- Carousel -->
+      <div class="testimonials-slider reveal-up" style="margin-top:60px;">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-slide">
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"Obsidian is not just a restaurant — it is a memory in the making. The Wagyu was transcendent, and the service was impeccable without ever feeling stiff. We've been five times and every visit feels like the first."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Amna Sheikh" />
+                <div><strong>Amna Sheikh</strong><span>Food Critic, Dawn</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-slide">
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"We celebrated our anniversary here and Chef Zara personally came to congratulate us. The tasting menu was a journey — every course a revelation. The chocolate sphere alone is worth the trip."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Bilal Raza" />
+                <div><strong>Bilal Raza</strong><span>Architect, Karachi</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-slide">
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"As someone who has dined at two- and three-star restaurants in Paris, I can say Obsidian holds its own. The Saffron Bisque is the best soup I have had anywhere in the world. Extraordinary."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Sophie Lemaire" />
+                <div><strong>Sophie Lemaire</strong><span>Restaurateur, Paris</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="testi-slide">
+            <div class="testi-card glass-card">
+              <div class="testi-stars">★★★★★</div>
+              <p class="testi-quote">"The ambiance is unlike anything Karachi has seen. Dark, warm, intimate — yet never oppressive. Pair that with the most attentive service team in the city, and you have Obsidian."</p>
+              <div class="testi-author">
+                <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Hamza Qureshi" />
+                <div><strong>Hamza Qureshi</strong><span>CEO, Qureshi Group</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-controls">
+          <button class="testi-btn" id="testPrev"><i class="ri-arrow-left-s-line"></i></button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testNext"><i class="ri-arrow-right-s-line"></i></button>
+        </div>
+      </div>
+
+      <!-- Static grid of all reviews -->
+      <div class="reviews-grid reveal-up" style="margin-top:80px;">
+        <div class="review-static glass-card">
+          <div class="testi-stars" style="font-size:1rem;margin-bottom:12px;">★★★★★</div>
+          <p>"Every dish tells a story. The lamb rack was cooked to absolute perfection — the harissa emulsion a masterstroke."</p>
+          <div class="testi-author" style="margin-top:16px;justify-content:flex-start;">
+            <img src="https://randomuser.me/api/portraits/men/12.jpg" alt="Omar" />
+            <div><strong>Omar Farooq</strong><span>Lahore</span></div>
+          </div>
+        </div>
+        <div class="review-static glass-card">
+          <div class="testi-stars" style="font-size:1rem;margin-bottom:12px;">★★★★★</div>
+          <p>"The Grand Marnier Soufflé is worth the 20-minute wait ten times over. A transcendent ending to a perfect dinner."</p>
+          <div class="testi-author" style="margin-top:16px;justify-content:flex-start;">
+            <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Hira" />
+            <div><strong>Hira Baig</strong><span>Islamabad</span></div>
+          </div>
+        </div>
+        <div class="review-static glass-card">
+          <div class="testi-stars" style="font-size:1rem;margin-bottom:12px;">★★★★★</div>
+          <p>"I've hosted three corporate dinners here. The private dining experience is seamless, sophisticated and always impressive."</p>
+          <div class="testi-author" style="margin-top:16px;justify-content:flex-start;">
+            <img src="https://randomuser.me/api/portraits/men/43.jpg" alt="Faisal" />
+            <div><strong>Faisal Mahmood</strong><span>CEO, TechFlow</span></div>
+          </div>
+        </div>
+        <div class="review-static glass-card">
+          <div class="testi-stars" style="font-size:1rem;margin-bottom:12px;">★★★★★</div>
+          <p>"The Mystic Garden mocktail is the most beautiful non-alcoholic drink I have ever tasted. Obsidian truly caters to everyone."</p>
+          <div class="testi-author" style="margin-top:16px;justify-content:flex-start;">
+            <img src="https://randomuser.me/api/portraits/women/29.jpg" alt="Sana" />
+            <div><strong>Sana Khalid</strong><span>Food Blogger</span></div>
+          </div>
+        </div>
+        <div class="review-static glass-card">
+          <div class="testi-stars" style="font-size:1rem;margin-bottom:12px;">★★★★★</div>
+          <p>"Came for my wife's birthday. Chef Zara had a personalised dessert prepared for her. The thoughtfulness was deeply touching."</p>
+          <div class="testi-author" style="margin-top:16px;justify-content:flex-start;">
+            <img src="https://randomuser.me/api/portraits/men/66.jpg" alt="Tariq" />
+            <div><strong>Tariq Siddiqui</strong><span>Karachi</span></div>
+          </div>
+        </div>
+        <div class="review-static glass-card">
+          <div class="testi-stars" style="font-size:1rem;margin-bottom:12px;">★★★★★</div>
+          <p>"The Tuna Tataki starter and Wagyu Striploin main — a combination I will dream about. Restaurant of the year, without question."</p>
+          <div class="testi-author" style="margin-top:16px;justify-content:flex-start;">
+            <img src="https://randomuser.me/api/portraits/women/81.jpg" alt="Nadia" />
+            <div><strong>Nadia Hassan</strong><span>Dubai</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align:center;margin-top:60px;" class="reveal-up">
+        <a href="reservation.html" class="btn-primary"><span>Experience It Yourself</span><i class="ri-arrow-right-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span>◆</span> OBSIDIAN</div>
+          <p>Where every bite tells a story. A fine dining sanctuary in the heart of Karachi.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Facebook"><i class="ri-facebook-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservation.html">Reservations</a></li><li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Opening Hours</h5>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><span>12:00 – 23:00</span></li>
+            <li><span>Friday</span><span>12:00 – 00:00</span></li>
+            <li><span>Saturday</span><span>11:00 – 00:00</span></li>
+            <li><span>Sunday</span><span>11:00 – 22:30</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Newsletter</h5>
+          <p>Subscribe for seasonal menus, events, and exclusive offers.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="your@email.com" />
+            <button><i class="ri-send-plane-fill"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Obsidian Fine Dining. All rights reserved.</p>
+        <p>Crafted with <span style="color:var(--gold)">◆</span> in Karachi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="ri-arrow-up-s-line"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

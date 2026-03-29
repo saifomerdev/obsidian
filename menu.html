@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Menu — OBSIDIAN Fine Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">OBSIDIAN</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-brand">
+      <a href="index.html"><span class="brand-diamond">◆</span> <span class="brand-name">OBSIDIAN</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="about.html"    class="nav-link">About</a></li>
+      <li><a href="menu.html"     class="nav-link active">Menu</a></li>
+      <li><a href="gallery.html"  class="nav-link">Gallery</a></li>
+      <li><a href="reviews.html"  class="nav-link">Reviews</a></li>
+      <li><a href="contact.html"  class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme"><i class="ri-sun-line"></i></button>
+      <a href="reservation.html" class="btn-reserve">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE BANNER -->
+  <div class="page-banner">
+    <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=1800&q=80" alt="Menu" />
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-content">
+      <span class="section-eyebrow">Culinary Creations</span>
+      <h1 class="page-banner-title">Our <em>Menu</em></h1>
+    </div>
+  </div>
+
+  <!-- ═══════════ MENU SECTION ═══════════ -->
+  <section class="menu section">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-sub">Seasonal ingredients, timeless technique, singular pleasure.<br/>All prices inclusive of taxes.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="menu-tabs reveal-up">
+        <button class="menu-tab active" data-tab="starters">Starters</button>
+        <button class="menu-tab" data-tab="mains">Main Course</button>
+        <button class="menu-tab" data-tab="desserts">Desserts</button>
+        <button class="menu-tab" data-tab="drinks">Drinks</button>
+      </div>
+
+      <div class="menu-panels">
+
+        <!-- STARTERS -->
+        <div class="menu-panel active" id="panel-starters">
+          <div class="menu-grid">
+            <div class="menu-card reveal-up">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1625944525533-473f1a3d54e7?w=400&q=80" alt="Burrata" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Heirloom Burrata</h4><span class="price">PKR 2,400</span></div>
+                <p>Creamy Italian burrata, Sicilian tomatoes, cold-pressed olive oil, micro basil.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-1">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=400&q=80" alt="Bisque" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Saffron Bisque</h4><span class="price">PKR 1,800</span></div>
+                <p>Slow-simmered prawn bisque with saffron cream, crispy shallots, dill oil.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-2">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1506280754576-f6fa8a873550?w=400&q=80" alt="Tuna" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Tuna Tataki</h4><span class="price">PKR 3,200</span></div>
+                <p>Seared yellowfin tuna, ponzu gel, avocado mousse, sesame crisp.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-3">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1572695157366-5e585ab2b69f?w=400&q=80" alt="Foie Gras" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Duck Foie Gras</h4><span class="price">PKR 4,500</span></div>
+                <p>Pan-seared foie gras, mango chutney, brioche toast, micro greens.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- MAINS -->
+        <div class="menu-panel" id="panel-mains">
+          <div class="menu-grid">
+            <div class="menu-card reveal-up">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&q=80" alt="Wagyu" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Wagyu Striploin</h4><span class="price">PKR 9,500</span></div>
+                <p>A5 Wagyu, truffle jus, pomme purée, seasonal vegetables, béarnaise.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-1">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1519984388953-d2406bc725e1?w=400&q=80" alt="Lamb" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Herb Lamb Rack</h4><span class="price">PKR 7,200</span></div>
+                <p>Frenched lamb rack, pistachio herb crust, harissa emulsion, ratatouille.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-2">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1485704686097-ed47f7263ca4?w=400&q=80" alt="Sea Bass" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Pan-Seared Sea Bass</h4><span class="price">PKR 5,800</span></div>
+                <p>Chilean sea bass, saffron bouillabaisse, fennel, confit tomato, crispy capers.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-3">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1574484284002-952d92456975?w=400&q=80" alt="Risotto" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Black Truffle Risotto</h4><span class="price">PKR 4,200</span></div>
+                <p>Carnaroli rice, black truffle, aged Parmigiano, white wine, truffle oil.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DESSERTS -->
+        <div class="menu-panel" id="panel-desserts">
+          <div class="menu-grid">
+            <div class="menu-card reveal-up">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&q=80" alt="Chocolate" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Valrhona Chocolate Sphere</h4><span class="price">PKR 2,200</span></div>
+                <p>Dark chocolate dome, salted caramel, hazelnut praline, gold leaf.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-1">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=400&q=80" alt="Crème Brûlée" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Vanilla Crème Brûlée</h4><span class="price">PKR 1,600</span></div>
+                <p>Madagascan vanilla bean custard, caramelised sugar, seasonal berry compote.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-2">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=400&q=80" alt="Soufflé" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Grand Marnier Soufflé</h4><span class="price">PKR 2,800</span></div>
+                <p>Light orange soufflé, crème anglaise, candied zest. <em>Allow 20 minutes.</em></p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-3">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1559181567-c3190bfaae4d?w=400&q=80" alt="Tart" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Lemon Verbena Tart</h4><span class="price">PKR 1,900</span></div>
+                <p>Crisp pastry, sharp lemon curd, verbena cream, Italian meringue.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- DRINKS -->
+        <div class="menu-panel" id="panel-drinks">
+          <div class="menu-grid">
+            <div class="menu-card reveal-up">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=400&q=80" alt="Cocktail" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Obsidian Old Fashioned</h4><span class="price">PKR 1,400</span></div>
+                <p>Smoked bourbon, activated charcoal simple syrup, orange bitters, black cherry.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-1">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1497534446932-c925b458314e?w=400&q=80" alt="Wine" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Burgundy Selection</h4><span class="price">From PKR 4,500</span></div>
+                <p>Curated Pinot Noir from Côte de Nuits, Gevrey-Chambertin, premier cru.</p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-2">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=400&q=80" alt="Mocktail" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Mystic Garden</h4><span class="price">PKR 900</span></div>
+                <p>Elderflower, cucumber, mint, lychee foam, rose water mist. <em>Non-alcoholic.</em></p>
+              </div>
+            </div>
+            <div class="menu-card reveal-up delay-3">
+              <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1521302080334-4bebac2763a6?w=400&q=80" alt="Coffee" /></div>
+              <div class="menu-card-body">
+                <div class="menu-card-top"><h4>Specialty Coffee</h4><span class="price">From PKR 650</span></div>
+                <p>Single-origin beans, pour-over or espresso. Ask your server for our seasonal roast.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /menu-panels -->
+
+      <!-- CTA -->
+      <div style="text-align:center;margin-top:64px;" class="reveal-up">
+        <p style="color:var(--cream-dim);margin-bottom:24px;">Ready for an unforgettable evening?</p>
+        <a href="reservation.html" class="btn-primary"><span>Book a Table</span><i class="ri-arrow-right-line"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span>◆</span> OBSIDIAN</div>
+          <p>Where every bite tells a story. A fine dining sanctuary in the heart of Karachi.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Facebook"><i class="ri-facebook-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Opening Hours</h5>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><span>12:00 – 23:00</span></li>
+            <li><span>Friday</span><span>12:00 – 00:00</span></li>
+            <li><span>Saturday</span><span>11:00 – 00:00</span></li>
+            <li><span>Sunday</span><span>11:00 – 22:30</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Newsletter</h5>
+          <p>Subscribe for seasonal menus, events, and exclusive offers.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="your@email.com" />
+            <button><i class="ri-send-plane-fill"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Obsidian Fine Dining. All rights reserved.</p>
+        <p>Crafted with <span style="color:var(--gold)">◆</span> in Karachi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="ri-arrow-up-s-line"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

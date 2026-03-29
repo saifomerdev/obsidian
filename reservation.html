@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Book a Table — OBSIDIAN Fine Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">OBSIDIAN</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <nav id="navbar">
+    <div class="nav-brand">
+      <a href="index.html"><span class="brand-diamond">◆</span> <span class="brand-name">OBSIDIAN</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"       class="nav-link">Home</a></li>
+      <li><a href="about.html"       class="nav-link">About</a></li>
+      <li><a href="menu.html"        class="nav-link">Menu</a></li>
+      <li><a href="gallery.html"     class="nav-link">Gallery</a></li>
+      <li><a href="reviews.html"     class="nav-link">Reviews</a></li>
+      <li><a href="contact.html"     class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme"><i class="ri-sun-line"></i></button>
+      <a href="reservation.html" class="btn-reserve active-page">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE BANNER -->
+  <div class="page-banner">
+    <img src="https://images.unsplash.com/photo-1424847651672-bf20a4b0982b?w=1800&q=80" alt="Reservation" />
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-content">
+      <span class="section-eyebrow">Reserve Your Evening</span>
+      <h1 class="page-banner-title">Book a <em>Table</em></h1>
+    </div>
+  </div>
+
+  <!-- ═══════════ RESERVATION SECTION ═══════════ -->
+  <section class="reservation section" style="position:relative;background:var(--dark);">
+    <div class="container" style="position:relative;z-index:1;">
+      <div class="res-inner reveal-up">
+        <div class="res-text">
+          <span class="section-eyebrow">Reserve Your Evening</span>
+          <h2 class="section-title">Secure Your <em>Seat</em></h2>
+          <p>Every great evening begins with a reservation. Secure your place at Obsidian and prepare to be transported.</p>
+          <ul class="res-info">
+            <li><i class="ri-time-line"></i> Lunch: 12:00 – 15:00 | Dinner: 19:00 – 23:30</li>
+            <li><i class="ri-phone-line"></i> +92 21 3456 7890</li>
+            <li><i class="ri-calendar-event-line"></i> Walk-ins subject to availability</li>
+            <li><i class="ri-information-line"></i> Confirmation sent within 24 hours</li>
+          </ul>
+        </div>
+        <form class="res-form glass-card" id="reservationForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="fname">Full Name</label>
+              <input type="text" id="fname" name="fname" placeholder="Zara Khan" required />
+              <span class="form-error" id="fnameErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="hello@example.com" required />
+              <span class="form-error" id="emailErr"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+92 300 1234567" required />
+              <span class="form-error" id="phoneErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="" disabled selected>Select guests</option>
+                <option>1 Guest</option><option>2 Guests</option><option>3 Guests</option>
+                <option>4 Guests</option><option>5–6 Guests</option><option>7–10 Guests</option>
+                <option>10+ (Private Event)</option>
+              </select>
+              <span class="form-error" id="guestsErr"></span>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Preferred Date</label>
+              <input type="date" id="date" name="date" required />
+              <span class="form-error" id="dateErr"></span>
+            </div>
+            <div class="form-group">
+              <label for="time">Preferred Time</label>
+              <select id="time" name="time" required>
+                <option value="" disabled selected>Select time</option>
+                <option>12:00 PM</option><option>12:30 PM</option><option>1:00 PM</option>
+                <option>1:30 PM</option><option>2:00 PM</option><option>7:00 PM</option>
+                <option>7:30 PM</option><option>8:00 PM</option><option>8:30 PM</option>
+                <option>9:00 PM</option><option>9:30 PM</option><option>10:00 PM</option>
+              </select>
+              <span class="form-error" id="timeErr"></span>
+            </div>
+          </div>
+          <div class="form-group full">
+            <label for="requests">Special Requests</label>
+            <textarea id="requests" name="requests" placeholder="Allergies, dietary restrictions, special occasions…" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-primary form-submit">
+            <span>Confirm Reservation</span><i class="ri-arrow-right-line"></i>
+          </button>
+          <div class="form-success" id="formSuccess">
+            <i class="ri-checkbox-circle-line"></i>
+            <p>Your reservation request has been received. We'll confirm within 24 hours.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span>◆</span> OBSIDIAN</div>
+          <p>Where every bite tells a story. A fine dining sanctuary in the heart of Karachi.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Facebook"><i class="ri-facebook-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li><li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li><li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservation.html">Reservations</a></li><li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Opening Hours</h5>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><span>12:00 – 23:00</span></li>
+            <li><span>Friday</span><span>12:00 – 00:00</span></li>
+            <li><span>Saturday</span><span>11:00 – 00:00</span></li>
+            <li><span>Sunday</span><span>11:00 – 22:30</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Newsletter</h5>
+          <p>Subscribe for seasonal menus, events, and exclusive offers.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="your@email.com" />
+            <button><i class="ri-send-plane-fill"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Obsidian Fine Dining. All rights reserved.</p>
+        <p>Crafted with <span style="color:var(--gold)">◆</span> in Karachi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="ri-arrow-up-s-line"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>

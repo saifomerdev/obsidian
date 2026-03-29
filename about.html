@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Us — OBSIDIAN Fine Dining</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;1,9..40,300&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">OBSIDIAN</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+    </div>
+  </div>
+
+  <!-- NAVBAR -->
+  <nav id="navbar">
+    <div class="nav-brand">
+      <a href="index.html"><span class="brand-diamond">◆</span> <span class="brand-name">OBSIDIAN</span></a>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html"    class="nav-link">Home</a></li>
+      <li><a href="about.html"    class="nav-link active">About</a></li>
+      <li><a href="menu.html"     class="nav-link">Menu</a></li>
+      <li><a href="gallery.html"  class="nav-link">Gallery</a></li>
+      <li><a href="reviews.html"  class="nav-link">Reviews</a></li>
+      <li><a href="contact.html"  class="nav-link">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button id="themeToggle" class="theme-btn" aria-label="Toggle theme"><i class="ri-sun-line"></i></button>
+      <a href="reservation.html" class="btn-reserve">Reserve a Table</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- PAGE HERO BANNER -->
+  <div class="page-banner">
+    <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=1800&q=80" alt="Restaurant interior" />
+    <div class="page-banner-overlay"></div>
+    <div class="page-banner-content">
+      <span class="section-eyebrow">Our Story</span>
+      <h1 class="page-banner-title">About <em>Obsidian</em></h1>
+    </div>
+  </div>
+
+  <!-- ═══════════ ABOUT SECTION ═══════════ -->
+  <section class="about section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal-left">
+          <div class="about-img-main">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?w=700&q=80" alt="Restaurant interior" />
+          </div>
+          <div class="about-img-accent">
+            <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=400&q=80" alt="Plated dish" />
+          </div>
+          <div class="about-years-badge">
+            <span class="yb-num">5+</span>
+            <span class="yb-text">Years of<br/>Excellence</span>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title">Born From Passion,<br /><em>Crafted With Purpose</em></h2>
+          <div class="about-divider"></div>
+          <p class="about-body">
+            Obsidian began as a vision — a place where cuisine transcends nourishment and becomes
+            an experience. Founded in 2019 by Executive Chef Zara Mirza, our kitchen draws from
+            the rich tapestry of South Asian flavours and reimagines them through a lens of
+            European fine dining technique.
+          </p>
+          <p class="about-body">
+            Every ingredient is sourced with intention. Every plate is composed as art. We believe
+            that true hospitality lies not in formality, but in the warmth of a meal that lingers
+            long after the last bite.
+          </p>
+          <p class="about-body">
+            From our hand-selected crockery to our curated wine cellar, every detail at Obsidian
+            is an act of love — a love for food, for people, and for the city of Karachi that
+            has embraced us so warmly.
+          </p>
+          <div class="about-stats">
+            <div class="stat"><span class="stat-num">12K+</span><span class="stat-label">Guests Served</span></div>
+            <div class="stat"><span class="stat-num">8</span><span class="stat-label">Awards Won</span></div>
+            <div class="stat"><span class="stat-num">40+</span><span class="stat-label">Curated Dishes</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Chef Card -->
+      <div class="chef-section reveal-up">
+        <div class="chef-card">
+          <div class="chef-img-wrap">
+            <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&q=80" alt="Chef Zara Mirza" />
+            <div class="chef-glow"></div>
+          </div>
+          <div class="chef-info">
+            <span class="chef-eyebrow">Meet the Visionary</span>
+            <h3 class="chef-name">Chef Zara Mirza</h3>
+            <p class="chef-title">Executive Chef & Co-Founder</p>
+            <p class="chef-bio">
+              Trained at Le Cordon Bleu Paris and honed her skills across Michelin-starred
+              kitchens in London and Tokyo, Zara returned to Pakistan with one goal: to put
+              South Asian fine dining firmly on the world map. Her philosophy is simple —
+              <em>"Let the ingredient speak; the chef merely listens."</em>
+            </p>
+            <div class="chef-signature">Zara Mirza</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Values -->
+      <div class="values-grid reveal-up">
+        <div class="value-card glass-card">
+          <i class="ri-leaf-line"></i>
+          <h4>Seasonal Sourcing</h4>
+          <p>Every ingredient follows the season. We partner with local farmers and global artisan producers.</p>
+        </div>
+        <div class="value-card glass-card">
+          <i class="ri-fire-line"></i>
+          <h4>Culinary Craft</h4>
+          <p>Classical technique meets bold innovation. Every dish is a dialogue between tradition and imagination.</p>
+        </div>
+        <div class="value-card glass-card">
+          <i class="ri-heart-line"></i>
+          <h4>Warm Hospitality</h4>
+          <p>Fine dining without pretension. Every guest is family — every visit, a celebration.</p>
+        </div>
+        <div class="value-card glass-card">
+          <i class="ri-award-line"></i>
+          <h4>Award-Winning</h4>
+          <p>8 awards and counting — including Best Fine Dining in Karachi three years running.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo"><span>◆</span> OBSIDIAN</div>
+          <p>Where every bite tells a story. A fine dining sanctuary in the heart of Karachi.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram"><i class="ri-instagram-line"></i></a>
+            <a href="#" aria-label="Facebook"><i class="ri-facebook-line"></i></a>
+            <a href="#" aria-label="Twitter"><i class="ri-twitter-x-line"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h5>Quick Links</h5>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="reservation.html">Reservations</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Opening Hours</h5>
+          <ul class="hours-list">
+            <li><span>Mon – Thu</span><span>12:00 – 23:00</span></li>
+            <li><span>Friday</span><span>12:00 – 00:00</span></li>
+            <li><span>Saturday</span><span>11:00 – 00:00</span></li>
+            <li><span>Sunday</span><span>11:00 – 22:30</span></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>Newsletter</h5>
+          <p>Subscribe for seasonal menus, events, and exclusive offers.</p>
+          <div class="newsletter-form">
+            <input type="email" placeholder="your@email.com" />
+            <button><i class="ri-send-plane-fill"></i></button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Obsidian Fine Dining. All rights reserved.</p>
+        <p>Crafted with <span style="color:var(--gold)">◆</span> in Karachi</p>
+      </div>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scrollTop" aria-label="Back to top"><i class="ri-arrow-up-s-line"></i></button>
+  <script src="script.js"></script>
+</body>
+</html>
